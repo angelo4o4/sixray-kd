@@ -1,0 +1,53 @@
+{
+  "seed": 44,
+  "variant": "pkd_encoder_aug",
+  "split": "test",
+  "student": "resnet18",
+  "metrics": {
+    "map": 0.3601258099079132,
+    "map_50": 0.6397829651832581,
+    "map_75": 0.34612491726875305,
+    "map_small": 0.0,
+    "map_medium": 0.2650138735771179,
+    "map_large": 0.38309767842292786,
+    "mar_1": 0.3546220660209656,
+    "mar_10": 0.4790721833705902,
+    "mar_100": 0.4790721833705902,
+    "mar_small": 0.0,
+    "mar_medium": 0.368943452835083,
+    "mar_large": 0.48017382621765137,
+    "map_per_class": [
+      0.7085458636283875,
+      0.3596852123737335,
+      0.17602436244487762,
+      0.2882511615753174,
+      0.26812249422073364
+    ],
+    "mar_100_per_class": [
+      0.7725046873092651,
+      0.4739837348461151,
+      0.31898733973503113,
+      0.42988505959510803,
+      0.4000000059604645
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "checkpoint_metadata": {
+    "epoch": 50,
+    "path": "C:\\Users\\89526\\Documents\\GitHub\\sixray-kd\\outputs\\pkd_encoder_resnet18_seeds43_46\\seed_44\\pkd_encoder_aug\\student_best_map.pth"
+  },
+  "student_detection_loss": {
+    "total_loss": 0.10321197710469113,
+    "objectness_loss": 0.017443640459949703,
+    "bbox_loss": 0.0013186718764914296,
+    "class_loss": 0.07258161770717404,
+    "assigned_objects": 2178,
+    "skipped_collisions": 8
+  }
+}
